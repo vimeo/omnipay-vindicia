@@ -36,7 +36,7 @@ use Omnipay\Common\Exception\InvalidRequestException;
  * method on an account, Vindicia will update the payment method details on all subscriptions.
  * Default is true.
  * - attributes: Custom values you wish to have stored with the payment method. They have
- * no affect on anything.
+ * no effect on anything.
  *
  * Example:
  * <code>

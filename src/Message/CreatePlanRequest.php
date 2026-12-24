@@ -30,7 +30,7 @@ use Omnipay\Common\Exception\InvalidRequestException;
  * This field’s value and its format are constrained by your payment processor; consult with
  * Vindicia Client Services before setting the value.
  * - attributes: Custom values you wish to have stored with the plan. They have
- * no affect on anything.
+ * no effect on anything.
  *
  * See CreateSubscriptionRequest for a code example.
  */

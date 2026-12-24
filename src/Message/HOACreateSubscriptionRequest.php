@@ -83,7 +83,7 @@ use Omnipay\Vindicia\NameValue;
  *
  *   $completeResponse = $gateway->complete(array(
  *       // use the webSessionReference from the authorize response to identify the session to complete
- *       'webSessionReference' => $purchaseResponse->getWebSessionReference()
+ *       'webSessionReference' => $subscriptionResponse->getWebSessionReference()
  *   ))->send();
  *
  *   if ($completeResponse->isSuccessful()) {
@@ -94,7 +94,7 @@ use Omnipay\Vindicia\NameValue;
  *       var_dump($completeResponse->getSubscription());
  *       // values that were passed in the form:
  *       var_dump($completeResponse->getFormValues());
- *       echo "The transaction risk score is: " . $authorizeResponse->getRiskScore();
+ *       echo "The transaction risk score is: " . $completeResponse->getRiskScore();
  *   } else {
  *       if ($completeResponse->isRequestFailure()) {
  *           echo 'The HOA request itself failed!' . PHP_EOL;

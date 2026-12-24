@@ -89,7 +89,7 @@ use Omnipay\Common\Exception\InvalidRequestException;
  *   $cancelResponse = $gateway->cancelSubscription(array(
  *       // identify the subscription to cancel. could do this by subscriptionReference as well
  *       'subscriptionId' => $subscriptionResponse->getSubscriptionId(),
- *       'coerce'         => $false // optional: coerce the gateway to force cancel the subscription.
+ *       'coerce'         => false // optional: coerce the gateway to force cancel the subscription.
  *   ))->send();
  *
  *   if ($cancelResponse->isSuccessful()) {

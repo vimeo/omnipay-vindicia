@@ -65,7 +65,7 @@ namespace Omnipay\Vindicia;
  *       var_dump($completeResponse->getTransaction());
  *       // values that were passed in the form:
  *       var_dump($completeResponse->getFormValues());
- *       echo "The transaction risk score is: " . $authorizeResponse->getRiskScore();
+ *       echo "The transaction risk score is: " . $completeResponse->getRiskScore();
  *   } else {
  *       if ($completeResponse->isRequestFailure()) {
  *           echo 'The HOA request itself failed!' . PHP_EOL;
