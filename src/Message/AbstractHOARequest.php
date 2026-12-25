@@ -147,7 +147,7 @@ abstract class AbstractHOARequest extends AbstractRequest
     {
         $this->validate('returnUrl', 'ip');
 
-        // make it so we can access the regular requests's getFunction method since we're
+        // make it so we can access the regular request's getFunction method since we're
         // faking double inheritance
         $getFunction = new ReflectionMethod(static::$REGULAR_REQUEST_CLASS, 'getFunction');
         $getFunction->setAccessible(true);
@@ -181,7 +181,7 @@ abstract class AbstractHOARequest extends AbstractRequest
         $values = array();
         $objectParamNames = $this->getObjectParamNames();
 
-        $payment_method_type = $this->getParameter('paymentMethodType') ?? self::PAYMENT_METHOD_CREDIT_CARD;;
+        $payment_method_type = $this->getParameter('paymentMethodType') ?? self::PAYMENT_METHOD_CREDIT_CARD;
         foreach ($objectParamNames as $object_name => $param_name) {
             $data = $this->regularRequest->getData($payment_method_type);
             $object = $data[$param_name];
@@ -212,7 +212,7 @@ abstract class AbstractHOARequest extends AbstractRequest
             foreach ($member as $key => $value) {
 
                 switch (strval($key)) {
-                    // some objects get added separately instead of in the nexted structure
+                    // some objects get added separately instead of in the nested structure
                     case 'sourcePaymentMethod':
                     case 'paymentMethod':
                         $keyExpanded = 'vin_PaymentMethod';

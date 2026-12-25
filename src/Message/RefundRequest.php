@@ -35,7 +35,7 @@ use Omnipay\Vindicia\VindiciaRefundItemBag;
  * Refunding by items may not work if you are using Vindicia's old tax engine.
  * - reason: A reason to attach to the refund. Optional.
  * - attributes: Custom values you wish to have stored with the refund. They have
- * no affect on anything.
+ * no effect on anything.
  *
  * Example:
  * <code>

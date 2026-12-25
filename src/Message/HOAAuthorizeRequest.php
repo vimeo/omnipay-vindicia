@@ -17,7 +17,7 @@ use Omnipay\Vindicia\NameValue;
  * - returnUrl: The URL the customer should be sent to after form submission and a
  * successful authorization. Required.
  * - errorUrl: The URL the customer should be sent to after form submission if the
- * authorization fails. Defaults the the returnUrl.
+ * authorization fails. Defaults to the returnUrl.
  * - hoaAttributes: The attributes parameter will specify attributes on the transaction,
  * so if you wish to specify attributes on the Web Session, you can use hoaAttributes.
  *
@@ -67,7 +67,7 @@ use Omnipay\Vindicia\NameValue;
  *       var_dump($completeResponse->getTransaction());
  *       // values that were passed in the form:
  *       var_dump($completeResponse->getFormValues());
- *       echo "The transaction risk score is: " . $authorizeResponse->getRiskScore();
+ *       echo "The transaction risk score is: " . $completeResponse->getRiskScore();
  *   } else {
  *       if ($completeResponse->isRequestFailure()) {
  *           echo 'The HOA request itself failed!' . PHP_EOL;

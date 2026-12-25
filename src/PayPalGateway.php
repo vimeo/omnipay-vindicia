@@ -11,7 +11,7 @@ namespace Omnipay\Vindicia;
  * You use the same username and password as you do with the regular Vindicia
  * gateway.
  *
- * NOTE: PayPal transactions cannot be voided/canceld and should be refunded instead.
+ * NOTE: PayPal transactions cannot be voided/canceled and should be refunded instead.
  *
  * Example:
  * <code>

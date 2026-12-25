@@ -19,7 +19,7 @@ use ReflectionMethod;
  * - returnUrl: The URL the customer should be sent to after form submission and a
  * successful authorization. Required.
  * - errorUrl: The URL the customer should be sent to after form submission if the
- * authorization fails. Defaults the the returnUrl.
+ * authorization fails. Defaults to the returnUrl.
  * - hoaAttributes: The attributes parameter will specify attributes on the transaction,
  * so if you wish to specify attributes on the Web Session, you can use hoaAttributes.
  *
@@ -190,7 +190,7 @@ class HOACreatePaymentMethodRequest extends AbstractHOARequest
      */
     protected function hasCustomer()
     {
-        // make it so we can access the regular requests's method since we're
+        // make it so we can access the regular request's method since we're
         // faking double inheritance
         $hasCustomer = new ReflectionMethod(static::$REGULAR_REQUEST_CLASS, 'hasCustomer');
         $hasCustomer->setAccessible(true);

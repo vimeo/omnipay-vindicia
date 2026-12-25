@@ -31,7 +31,7 @@ use Omnipay\Common\Exception\InvalidRequestException;
  * an exemptionId and a region. Optionally, they can also contain an active parameter, which
  * is true by default.
  * - attributes: Custom values you wish to have stored with the customer. They have
- * no affect on anything.
+ * no effect on anything.
  *
  * Example:
  * <code>
